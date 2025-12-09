@@ -1,0 +1,1001 @@
+CID,modd_customer_id,Marketability,Apretude ECL Tier,Apretude EC Flag,Apretude Early Engager,Apretude Adoption Segments,Apretude Market Flag,Apretude Target List,Apretude Persona Tier,Apretude Protect and Grow,Apretude 3_2_1,Apretude Campus Name,Apretude Campus Priority,Apretude Campus CID,Last Apretude Rep Call,Apretude Prescriber
+2040740210,128782,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P1: Informed Innovator,No,null,COMMUNITY CLINIC INC,Priority 3,2002905325,2023-10-31,Regular
+2020505047,140824,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,YELM FAMILY MEDICINE PLLC,null,2002819844,null,New
+2038833001,346345,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,CASPER NATRONA COUNTY HEALTH DEPARTMENT,null,2002816528,null,New
+3047788,352893,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P3: Efficient Empath,Yes,null,AVANCE PRIMARY CARE GARNER,Priority 2,2020962285,null,Regular
+2566131,10964,Opt-Out,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P1: Informed Innovator,No,null,FRIEND FAMILY HEALTH CENTER,Priority 3,2022954545,null,New
+2039782593,378159,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,null,Yes,P3: Efficient Empath,No,null,ADVENTIST HEALTH TEHACHAPI VALLEY,null,2002804164,null,Never
+2019138052,112686,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,New
+2048144633,396204,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,null,null,null,null,null,null,null,null,Never
+3249468,41192,Marketable - Valid Email,Tier 3,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,No,null,HARVARD UNIVERSITY HEALTH SERVICES,Priority 3,2002877524,null,Never
+2020595590,130689,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P1: Informed Innovator,No,null,AMAZON ONE MEDICAL,Priority 3,2019423081,2023-10-18,New
+389271,341540,"Undetermined, but not a part of Target List",null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2025507859,87288,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-12-20,Never
+1002401324,39209,Opt-Out,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,WESLEY HEALTH CENTERS,Priority 3,2048239975,2023-08-31,Loyalist
+2005586870,121659,Marketable - Safe to Send,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,Yes,null,DUKE PRIMARY CARE SOUTH DURHAM,Priority 2,2003219763,null,Never
+2005588239,342285,"Undetermined, but not a part of Target List",null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2027029686,94243,"Undetermined, but not a part of Target List",null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2018497161,98746,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,Yes,null,ONE MEDICAL,Priority 2,2039341181,2022-11-03,New
+2041180258,121505,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-11-07,Never
+3034596,2690,"Undetermined, but not a part of Target List",null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2045743402,346480,"Undetermined, but not a part of Target List",null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3147118,19876,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P1: Informed Innovator,Yes,null,KINGS COUNTY HOSPITAL CENTER,Priority 2,2002807587,2024-05-14,Never
+744015,76406,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P5: Consistent Professional,Yes,null,RONALD REAGAN UNIVERSITY OF CALIFORNIA LOS ANGELES MEDICAL CENTER,Priority 1,2002812075,null,Never
+2576175,21228,Opt-Out,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P1: Informed Innovator,Yes,null,UCHEALTH INFECTIOUS DISEASE TRAVEL CLINIC ANSCHUTZ MEDICAL CAMPUS,Priority 1,2025759590,2025-10-15,Never
+2016840297,117322,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P6: Ambitious Achiever,Yes,null,SANFORD INFECTIOUS DISEASE AND TRAVEL CLINIC FARGO,Priority 2,2021488705,2023-02-07,Never
+2004791478,103720,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,BROADWAY FAMILY HEALTH CENTER,null,2003004260,null,Never
+2258405,38535,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P4: Intuitive Supporter,Yes,null,NORTHWESTERN MEMORIAL HOSPITAL,Priority 1,2002807613,2023-09-11,Never
+2020858798,108735,"Undetermined, but a part of Target List",Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,No,null,OHIOHEALTH PHYSICIANS GROUP PRIMARY CARE,Priority 3,2021010376,2023-11-15,Never
+644045,71338,Opt-Out,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3216701,2050,Marketable - Valid Email,Non-ECL,EC,Early Engager,Non-Retail Writer,Priority,Yes,P6: Ambitious Achiever,Yes,null,BAYLOR SAINT LUKES MEDICAL CENTER MCNAIR CAMPUS,Priority 2,2047366938,2023-09-01,Never
+2026281598,205972,"Undetermined, but not a part of Target List",null,null,null,null,Non-Priority,None,null,null,null,null,null,null,2023-04-17,Never
+2016789102,113782,Marketable - Valid Email,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P5: Consistent Professional,Yes,Perform,THE MOUNT SINAI HOSPITAL,Priority 1,2002807539,null,Never
+3412858,21117,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3185550,9890,Marketable - Valid Email,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2020936876,342936,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,No,null,BAYLOR COLLEGE OF MEDICINE MEDICAL CENTER,Priority 3,2020143634,null,Never
+2022558223,343149,Opt-Out,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,LIFE CONNECTIONS HEALTH CENTER,null,2003279367,null,Never
+1002401115,4028,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2035779694,128730,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,FOUNDATIONS FAMILY MEDICINE PC,Priority 3,2003213036,2023-12-04,Never
+2041999529,346618,"Undetermined, but not a part of Target List",null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3273013,19443,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,UCLA HEALTH BEVERLY HILLS SPECIALTY CARE,Priority 2,2034365936,2022-04-19,Never
+2315466,344880,Bounce,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,null,null,null,null,Never
+734036,341691,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+3346648,345177,Marketable - Valid Email,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2025602244,343180,"Undetermined, but not a part of Target List",null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2026439565,140739,Opt-Out,Tier 1,Non-EC,Early Engager,Confidence,Non-Priority,Yes,P1: Informed Innovator,Yes,null,AHF HEALTHCARE CENTER QUEENS,Priority 2,2026860458,2025-05-15,Loyalist
+2021047385,89119,Marketable - Valid Email,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+1000749224,18504,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,OPTUM BURBANK,null,2407356065,null,Never
+95811,70755,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2019839146,83412,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,NEIGHBORHOOD HEALTH MARK CENTER,Priority 3,2047513812,2023-12-08,Never
+2027046460,94247,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,MEDICAL GROUP OF THE CAROLINAS FAMILY MEDICAL CENTER,null,2002826311,null,Never
+505748,66267,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P1: Informed Innovator,No,null,GREATER PHILADELPHIA HEALTH ACTION INC,Priority 3,2016087787,2022-05-17,New
+3290369,39787,Marketable - Valid Email,Tier 1,Non-EC,Early Engager,Prescribe,Priority,Yes,P1: Informed Innovator,Yes,Perform,BAAL PERAZIM WELLNESS INC,Priority 1,2003252394,2024-02-14,Loyalist
+2027599284,102461,Opt-Out,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2025-03-25,Never
+2025946214,120101,Bounce,Non-ECL,Non-EC,null,Non-Retail Writer,Priority,Yes,P5: Consistent Professional,Yes,null,CHA CAMBRIDGE HOSPITAL,Priority 1,2002805090,null,Never
+2021326486,89155,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3343715,22746,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3093093,9854,Opt-Out,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,New
+3130512,7645,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-05-11,Never
+2027032132,343290,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,MEMORIAL SLOAN KETTERING CANCER CENTER,null,2038859341,null,Never
+2249390,31322,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2005587219,345335,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2025539854,343170,"Undetermined, but a part of Target List",Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,UPPER ARLINGTON PREVENTATIVE PRIMARY CARE,Priority 3,2025528345,null,Never
+2019148734,80547,Opt-Out,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,No,null,MEDICAL OFFICES OF MANHATTAN,Priority 3,2043677536,2023-12-19,Never
+2569742,30562,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,MEDEXPRESS URGENT CARE,null,2019100274,null,Never
+3395963,345188,Bounce,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2020938557,127648,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,CAPITOL HILL MEDICAL PLLC,Priority 1,2002852398,2023-12-20,Never
+3404777,35745,Bounce,Non-ECL,Non-EC,Early Engager,Prescribe,Priority,Yes,P6: Ambitious Achiever,Yes,null,OHIOHEALTH RIVERSIDE METHODIST HOSPITAL,Priority 2,2002811883,2023-11-29,New
+24092,344479,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2019830933,107022,Opt-Out,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2041153222,113325,"Undetermined, but a part of Target List",null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2016340488,134199,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,Yes,null,THE POLYCLINIC DOWNTOWN,Priority 2,2002891738,2023-12-14,Never
+3026433,19290,Bounce,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P3: Efficient Empath,No,null,AXELIX HEALTH CONSULTING,Priority 3,2006830025,2023-02-01,Never
+1001837022,7312,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,Yes,null,UW PRIMARY CARE AT BELLTOWN,Priority 2,2002875222,2023-04-14,Never
+2020939625,342922,Marketable - Valid Email,Tier 3,Non-EC,null,Prescribe,Priority,Yes,P3: Efficient Empath,No,null,MANAKAI O MALAMA INTEGRATIVE HEALTHCARE GROUP,Priority 3,2003246446,null,Regular
+3307820,26754,Bounce,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,Yes,null,IHA INFECTIOUS DISEASES ANN ARBOR CAMPUS,Priority 2,2025986479,null,New
+2703286,24877,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2020901527,129590,Bounce,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P3: Efficient Empath,Yes,null,HOWARD BROWN HEALTH,Priority 1,2003008240,2023-12-16,New
+2018507011,94086,"Undetermined, but not a part of Target List",null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3116425,345015,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3250317,18741,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2042434099,138892,Marketable - Valid Email,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+108531,341494,Marketable - Valid Email,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,NAVAL MEDICAL CENTER SAN DIEGO BALBOA,Priority 2,2002807550,null,Never
+2045745972,106378,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-12-19,Never
+2032050302,121952,Bounce,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,ATRIUS HEALTH HARVARD VANGUARD MEDICAL ASSOCIATES COPLEY,Priority 2,2002842710,null,Never
+2041576981,112664,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-11-08,Never
+2046526934,137473,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,Perform,HIGHLANDS HEALTH FOR LIFE,Priority 1,2008921423,2023-12-18,Never
+661114,62991,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2022-06-14,Never
+841561,50359,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2709441,6072,Bounce,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,Yes,null,RENAISSANCE FAMILY CLINIC,Priority 2,2019662918,2023-12-06,Never
+2047227283,344426,Marketable - Valid Email,Tier 2,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,ANCHOR HEALTH INITIATIVE,Priority 2,2041186239,2023-12-07,Regular
+3333954,12997,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,ONE MEDICAL,Priority 3,2025299613,null,Never
+2024828043,346048,Marketable - Safe to Send,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,KAISER PERMANENTE WEST LOS ANGELES MEDICAL CENTER,null,2002807238,null,Never
+3291360,1283,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,BON SECOURS MONUMENT INTERNAL MEDICINE,null,2026844718,null,Never
+778377,344633,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2047155331,344337,"Undetermined, but a part of Target List",Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,HOUSTON HEALTH DEPARTMENT,Priority 3,2003008239,null,Never
+3284737,616,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Prescribe,Non-Priority,Yes,P3: Efficient Empath,Yes,null,WELLSTAR MEDICAL GROUP INFECTIOUS DISEASE,Priority 2,2002883822,2023-05-17,Regular
+2932593,25614,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,LITTLEJOHN BEN OFFICE,null,2027095454,2023-09-20,Never
+3189606,39360,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,PROVIDENCE MEDICAL GROUP LLOYD,null,2025395458,null,Never
+null,121045,null,null,null,Early Engager,null,Priority,null,null,null,null,null,null,null,2023-11-20,Never
+2025996047,106082,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,PINELLAS COUNTY HEALTH DEPARTMENT,Priority 2,2003093437,2024-01-16,Loyalist
+2027440503,93071,Invalid/Unsafe to Send,Tier 1,Non-EC,Early Engager,Recognize Need,Priority,Yes,P1: Informed Innovator,Yes,null,PRISM HEALTH NORTH TEXAS,Priority 1,2046103423,2025-10-21,Regular
+2027306636,101387,Marketable - Safe to Send,Tier 3,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P3: Efficient Empath,Yes,null,PLANNED PARENTHOOD OF SOUTHERN NEW ENGLAND INC,Priority 2,2002816043,2023-04-20,New
+2025359566,343284,Opt-Out,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,ONE MEDICAL,null,2046596539,null,Never
+216148,73995,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-09-29,Never
+738467,74407,Marketable - Valid Email,Tier 1,Non-EC,Early Engager,Confidence,Priority,Yes,P1: Informed Innovator,Yes,Perform,BETANCES HEALTH CENTER,Priority 1,2002818004,2023-12-20,Loyalist
+2022884129,107197,Opt-Out,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+1078759,22267,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2025-06-27,Never
+1001782666,345228,Marketable - Safe to Send,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,ALPINE MEDICAL GROUP LLC,Priority 3,2043677421,2023-10-12,Never
+3307378,345143,Marketable - Safe to Send,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,Yes,null,PLUSHCARE,Priority 1,2044049564,2024-09-17,Never
+1738543,24614,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P1: Informed Innovator,Yes,null,KINGS COUNTY HOSPITAL CENTER,Priority 2,2002807587,2023-09-25,New
+2024831258,343167,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2025461477,105095,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,RYAN HEALTH WADSWORTH,Priority 3,2043213842,2023-08-04,Regular
+2046541403,344276,"Undetermined, but not a part of Target List",null,null,null,null,Priority,None,null,null,null,null,null,null,2022-09-29,Never
+817863,72287,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2022550502,342930,Opt-Out,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2019140389,139174,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Prescribe,Priority,Yes,P4: Intuitive Supporter,No,null,TRUECARE LA MISION,Priority 3,2018682609,2024-09-16,New
+2020946039,345767,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2025427954,95526,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+82912,74364,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2020841603,119168,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P6: Ambitious Achiever,Yes,Perform,HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA,Priority 1,2002808616,2023-03-14,Never
+222268,52910,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,RESPONSIVE INFECTIOUS DISEASE SOLUTIONS,Priority 3,2018795868,2023-07-31,Never
+295026,48215,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2024936437,343259,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2021480414,125647,Opt-Out,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,BRAZOS COUNTY HEALTH DEPARTMENT,Priority 3,2002815432,2024-07-24,Never
+446008,64233,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P2: Sympathetic Conventionalist,No,null,FLEAGLE KURT A OFFICE,Priority 3,2002857635,2023-12-11,New
+2561922,37416,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Prescribe,Priority,Yes,P6: Ambitious Achiever,No,null,COMPREHENSIVE HEALTH AND WELLNESS CENTER PA,Priority 3,2022480644,null,New
+3356079,248519,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,ONE MEDICAL,Priority 3,2021178667,null,Never
+3129795,19339,"Undetermined, but not a part of Target List",null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2033602624,343687,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,JOHN MUIR HEALTH PHYSICIAN NETWORK,Priority 3,2002868756,null,Never
+3014632,25460,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,INFECTIOUS DISEASE CONSULTANTS,Priority 3,2003129077,2024-09-09,Never
+2026989152,103605,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P3: Efficient Empath,No,null,AVANCE PRIMARY CARE CARY,Priority 3,2022572040,2023-10-02,New
+314835,344542,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,UCI STUDENT HEALTH CENTER,Priority 3,2003141332,null,Never
+3338151,12924,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2046719224,344222,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,PLANNED PARENTHOOD OF GREATER TEXAS,Priority 3,2002898657,null,Never
+3203296,19116,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,AKASH MEDICAL CARE,null,2003241410,null,Never
+947356,20972,Marketable - Safe to Send,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,Yes,null,ONE MEDICAL,Priority 1,2021341586,null,Never
+988572,31938,Bounce,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,NYU LANGONE HUNTINGTON MEDICAL GROUP,Priority 3,2002835074,2023-12-06,Never
+75373,341480,Marketable - Safe to Send,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,VA PUGET SOUND HEALTH CARE SYSTEM AMERICAN LAKE DIVISION,null,2002846962,null,Never
+2027276236,139960,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-09-12,Never
+2025930099,346209,"Undetermined, but not a part of Target List",null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2020697306,126931,Marketable - Valid Email,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,THE GEORGE WASHINGTON UNIVERSITY HOSPITAL,Priority 1,2002804790,2023-11-13,Never
+2603939,344939,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,PLANNED PARENTHOOD OF THE COLUMBIA WILLAMETTE NORTHEAST PORTLAND CENTER,Priority 3,2021475260,null,Never
+1047743,23069,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Prescribe,Priority,Yes,P3: Efficient Empath,No,null,TRU MEDICAL MANAGEMENT,Priority 3,2047460627,null,New
+79491,44167,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,PERLMAN CLINIC,Priority 3,2036367849,null,New
+3139244,13906,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+null,65939,null,null,null,Early Engager,null,Priority,null,null,null,null,null,null,null,null,Never
+2041161433,83499,Marketable - Safe to Send,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,AHF HEALTHCARE CENTER COLUMBIA,Priority 3,2040309218,null,Never
+2019609821,119531,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-11-27,Never
+303028,70444,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+3287353,345174,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P5: Consistent Professional,Yes,null,UNIVERSITY OF KENTUCKY ALBERT B CHANDLER MEDICAL CENTER,Priority 1,2002812109,null,Never
+2025405814,345942,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+867774,79399,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2565482,12823,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,Yes,null,TOLUCA LAKE HEALTH CENTER,Priority 2,2002843371,2023-05-17,Never
+2016786874,345448,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+237646,41225,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P6: Ambitious Achiever,Yes,Transform,RUSH MEDICAL COLLEGE,Priority 1,2003202084,2023-12-05,Never
+2257063,29534,Bounce,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,MADIGAN ARMY MEDICAL CENTER,Priority 3,2002803852,2022-05-09,Never
+3096472,38829,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-06-13,Never
+3122309,17749,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P6: Ambitious Achiever,Yes,null,EAST TENNESSEE STATE UNIVERSITY,Priority 2,2027095883,null,Never
+207815,75062,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+808586,54564,Opt-Out,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,No,null,ORANGE COAST COLLEGE STUDENT HEALTH CENTER,Priority 3,2003140133,2024-04-08,Never
+809251,344690,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3022134,12974,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+3333962,40114,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+1001819399,18083,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Prescribe,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,CRESCENTCARE MID CITY,Priority 1,2021284019,2023-11-27,Loyalist
+134929,76678,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+839634,43670,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+691178,45042,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,SUN RIVER HEALTH MAXINE S POSTAL,Priority 3,2003175248,2023-12-15,Regular
+2025412724,343262,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P1: Informed Innovator,Yes,Perform,HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA,Priority 1,2002808616,null,Never
+2044563674,343875,Marketable - Valid Email,Tier 1,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,COMMUNITY HEALTHCARE NETWORK WASHINGTON HEIGHTS,Priority 2,2020364485,null,Never
+811650,75319,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,TENENBAUM VICTOR L OFFICE,Priority 3,2002917151,2022-05-19,Never
+2025658092,116067,Marketable - Safe to Send,Tier 1,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,No,null,RED HOOK FAMILY HEALTH CENTER AT NYU LANGONE,Priority 3,2047782392,null,Never
+3238821,3662,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,OCHSNER UNIVERSITY HOSPITAL AND CLINICS,Priority 2,2002807629,2023-12-20,Never
+2022992477,343209,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2602439,344908,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2041606765,122331,Marketable - Valid Email,Tier 3,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,TOTAL CARE PRIMARY CARE SAN MARCOS,Priority 3,2046254657,2024-09-20,New
+2036865595,129188,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,2023-03-14,Never
+2006392310,109703,Bounce,Tier 1,Non-EC,Early Engager,Confidence,Non-Priority,Yes,P3: Efficient Empath,Yes,null,WEST VIRGINIA HEALTH RIGHT INC,Priority 2,2003209733,null,Loyalist
+364456,81684,Marketable - Valid Email,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,SKAGIT REGIONAL CLINICS MOUNT VERNON,Priority 3,2002819824,2023-12-15,New
+2016787338,131806,Marketable - Valid Email,Tier 1,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,NORTHWELL HEALTH PHYSICIAN PARTNERS AT CHELSEA NORTH,Priority 2,2008921986,2023-10-02,Never
+2003773729,23344,Opt-Out,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P3: Efficient Empath,Yes,Transform,UNIVERSITY OF CALIFORNIA SAN FRANCISCO MEDICAL CENTER AT PARNASSUS,Priority 1,2002812086,2023-12-15,Never
+3205480,34001,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P6: Ambitious Achiever,No,null,MONTEFIORE SAINT LUKES CORNWALL OUTPATIENT CENTER,null,2047790420,null,Never
+471704,50578,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+1001783652,29860,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2027499249,136380,Marketable - Valid Email,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+3120676,13042,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3189433,11414,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,PLANNED PARENTHOOD OF ORANGE AND SAN BERNARDINO COUNTIES,null,2002821549,null,Never
+2019242414,126260,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3394942,15196,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,Yes,null,SHARP REES-STEALY MEDICAL GROUP DOWNTOWN SAN DIEGO,Priority 2,2002811638,null,Never
+927401,46427,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P1: Informed Innovator,Yes,Perform,BETH ISRAEL DEACONESS MEDICAL CENTER,Priority 1,2002804196,2023-11-21,Never
+2021299830,342984,Marketable - Valid Email,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+1084767,3899,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+1084903,93,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P1: Informed Innovator,No,null,MEDICAL ASSOCIATES PLUS,Priority 3,2003295989,2023-04-03,New
+1002405409,17287,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P3: Efficient Empath,No,null,ATRIUS HEALTH,Priority 3,2002892533,2023-12-08,Never
+2025879649,108908,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,SPIRA CARE,null,2027553183,null,Never
+2027209178,109606,Marketable - Valid Email,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,SHARP REES-STEALY GENESEE,Priority 2,2047459074,2023-10-13,Never
+3132409,34749,Opt-Out,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2046158919,344126,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,Yes,Transform,FAMILY TREE CLINIC,Priority 2,2003012865,null,Never
+2004120279,136956,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-12-05,Never
+823216,63995,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2047616515,346919,"Undetermined, but a part of Target List",Tier 1,Non-EC,null,Prescribe,Non-Priority,Yes,P4: Intuitive Supporter,Yes,null,CEMPA COMMUNITY CARE,Priority 1,2003263268,null,Regular
+2026199850,130953,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2022-03-15,Never
+2563304,15182,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,MOUNT CARMEL MEDICAL GROUP NEW ALBANY,Priority 3,2002882054,null,Never
+595693,60181,Bounce,null,null,null,null,Priority,None,null,null,null,null,null,null,2023-12-07,Never
+2025414282,343267,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+3266675,26663,Opt-Out,Tier 2,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P1: Informed Innovator,Yes,null,MOUNT SINAI HARLEM HEALTH CENTER,Priority 2,2048070602,2025-07-10,Never
+1021089,38415,Marketable - Valid Email,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,Perform,VILLAGE PARK MEDICAL PC,Priority 1,2002907545,2023-09-14,Never
+901464,50379,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,CHARLES COUNTY HEALTH DEPARTMENT,null,2002872252,null,Never
+2003939393,128532,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P6: Ambitious Achiever,Yes,Perform,MONTEFIORE MEDICAL CENTER MOSES CAMPUS,Priority 1,2002807527,null,Never
+2032079338,123467,Marketable - Safe to Send,Non-ECL,EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P6: Ambitious Achiever,Yes,Transform,KC CARE HEALTH CENTER,Priority 1,2003139888,null,Regular
+2983615,7347,Marketable - Safe to Send,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,Yes,null,ONE MEDICAL,Priority 1,2020680158,null,Never
+2005573041,111936,Bounce,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,EVERSIDE HEALTH,null,2024773484,2023-12-12,Never
+1000025592,342184,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,No,null,PIMA COUNTY HEALTH DEPARTMENT,Priority 3,2003093433,2023-11-02,Never
+778291,45917,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P1: Informed Innovator,No,null,BAY AREA INFECTIOUS DISEASE,Priority 3,2003000328,2023-08-31,Never
+2045973253,346744,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+930174,344697,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3376605,41284,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,GENESEE MEDICAL GROUP,Priority 3,2003150903,null,New
+1047036,30092,Opt-Out,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P1: Informed Innovator,No,null,INFECTIOUS DISEASE SERVICES OF GEORGIA PC,Priority 3,2003310438,2023-10-19,Regular
+2024881633,345910,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+681758,55697,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,Yes,null,INFECTIOUS DISEASE ASSOCIATES AND TRAVEL MEDICINE CLINIC,Priority 2,2003277051,2023-11-22,Regular
+1002622272,13399,Marketable - Safe to Send,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2041584736,110889,"Undetermined, but a part of Target List",Tier 2,Non-EC,Early Engager,Prescribe,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,ONE MEDICAL,Priority 2,2020768790,2023-12-22,Loyalist
+2907672,341947,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,Perform,FENWAY COMMUNITY HEALTH CENTER,Priority 1,2003277805,null,Never
+1001793869,342287,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,VIRGINIA MASON HOSPITAL,Priority 1,2002807096,null,Never
+2019648030,98834,Marketable - Valid Email,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,No,null,ERIE EVANSTON SKOKIE HEALTH CENTER,Priority 3,2019880520,null,Regular
+2016877016,139067,Bounce,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-06-06,Never
+371868,50720,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,MORLEDGE MEDICAL,Priority 3,2003223761,2023-12-21,Never
+3102098,26534,Marketable - Safe to Send,Tier 2,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,No,null,FLORIDA DEPARTMENT OF HEALTH IN OKALOOSA COUNTY,Priority 3,2002815396,2023-10-18,Never
+2020945853,342981,Marketable - Safe to Send,Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,Transform,UCLA SANTA MONICA MEDICAL CENTER,Priority 2,2002812080,null,Never
+865906,51967,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Prescribe,Priority,Yes,P1: Informed Innovator,Yes,null,SAN FRANCISCO COMMUNITY HEALTH CENTER,Priority 2,2018796641,2023-12-14,Regular
+2025973786,116634,Opt-Out,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,2023-11-06,Never
+2025661793,110746,Marketable - Valid Email,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+253818,79194,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-10-11,Never
+2250664,29635,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,LOUDOUN MEDICAL GROUP,null,2021489080,null,Never
+2036322984,343751,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2027379548,137600,Marketable - Safe to Send,Tier 1,Non-EC,Early Engager,Confidence,Priority,Yes,P4: Intuitive Supporter,Yes,Perform,NY MEDICAL,Priority 1,2022644164,2023-12-11,Loyalist
+2039808256,346365,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,No,null,PLANNED PARENTHOOD OF NASSAU COUNTY INC,Priority 3,2003018904,null,Never
+135397,71655,Bounce,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,NORTHWESTERN MEDICAL GROUP,Priority 1,2002881490,2023-11-17,Never
+673335,56449,Bounce,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-12-11,Never
+3411377,14119,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,CHICAGO HEALTH MEDICAL GROUP,Priority 3,2023066410,null,Never
+null,64255,null,null,null,Early Engager,null,Non-Priority,null,null,null,null,null,null,null,2022-10-20,Never
+2018716506,112662,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+1002418672,24184,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P6: Ambitious Achiever,Yes,null,REGIONAL ONE HEALTH EXTENDED CARE HOSPITAL,Priority 2,2025673755,2023-11-27,Never
+982276,15815,Invalid/Unsafe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,New
+1087067,2407,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,CAROLINA HEALTH CENTERS INC,null,2018929079,null,Never
+1018095,344785,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2022745929,343189,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,PLANNED PARENTHOOD,Priority 3,2045797771,null,Never
+2021069547,342967,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,THERESA LEE PUBLIC HEALTH CENTER,null,2003009049,null,Never
+1080725,19034,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,MOUNT SINAI COMPREHENSIVE HEALTH CENTER,Priority 1,2017600831,2023-12-13,Never
+2024911686,87106,Marketable - Valid Email,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-08-18,Never
+2018505009,129127,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,No,null,ESPERANZA HEALTH CENTER KENSINGTON,Priority 3,2003250956,2023-04-18,Regular
+152187,46448,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2034418548,127315,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,2023-10-23,Never
+2034377002,129603,Marketable - Valid Email,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-10-24,Never
+254420,43866,Opt-Out,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+248995,41664,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P1: Informed Innovator,Yes,Perform,GRADY PONCE DE LEON CENTER,Priority 1,2002905522,2022-02-02,Never
+385537,74572,Marketable - Safe to Send,Tier 1,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,Transform,WESTSIDE MEDICAL GROUP PC,Priority 2,2003176677,2023-12-21,Regular
+2020691805,120795,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,PLANNED PARENTHOOD OF LOS ANGELES,null,2003145848,null,Never
+2005574506,342391,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+833500,63676,Bounce,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,Yes,Transform,MIAMI BEACH COMMUNITY HEALTH CENTER,Priority 2,2003278970,2023-05-04,New
+2046930600,346913,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Prescribe,Non-Priority,Yes,P6: Ambitious Achiever,No,null,PLANNED PARENTHOOD OF SOUTHERN NEW ENGLAND INC,null,2003019320,null,New
+3118362,341895,Marketable - Safe to Send,Tier 3,Non-EC,Early Engager,Prescribe,Priority,Yes,P3: Efficient Empath,No,null,HONORHEALTH OCCUPATIONAL HEALTH,Priority 3,2026951363,null,Regular
+886212,50375,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,Yes,Perform,EVERGREEN HEALTH MEDICAL GROUP,Priority 1,2019804815,2023-10-26,Regular
+2018503831,345588,Marketable - Valid Email,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2045578541,114546,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,PLANNED PARENTHOOD OF THE SAINT LOUIS REGION,null,2002936036,null,Never
+41742,46459,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,Yes,null,UPMC MONTEFIORE,Priority 1,2003148384,2023-11-16,Never
+2004829450,116464,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,No,null,MOUNT SINAI DOCTORS GREENWICH STREET,Priority 3,2027022213,2023-11-07,Never
+478322,81756,Bounce,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,null,Never
+2045752427,346729,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,LUTHERAN HEALTH PHYSICIANS FAMILY MEDICINE NEW HAVEN,null,2024852097,null,Never
+76130,79661,Opt-Out,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P5: Consistent Professional,Yes,Perform,UC BERKELEY UNIVERSITY HEALTH SERVICES,Priority 1,2003178539,null,Never
+2027033688,343517,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-10-20,Never
+2046185087,130045,Bounce,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+336079,79440,Opt-Out,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,No,null,SAINT LUKES EPISCOPAL PRESBYTERIAN HOSPITAL,Priority 3,2002812131,2023-12-14,New
+2018498187,102378,Opt-Out,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P2: Sympathetic Conventionalist,Yes,Perform,MONTEFIORE MEDICAL CENTER MOSES CAMPUS,Priority 1,2002807527,null,Never
+3042464,39256,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P5: Consistent Professional,Yes,Transform,EAST BAY AIDS CENTER,Priority 2,2003291210,2022-06-28,Never
+222831,42970,Marketable - Valid Email,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,CRESCENTCARE MID CITY,Priority 1,2021284019,2023-08-15,New
+2008956832,137044,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,KIRKWOOD HEALTH CENTER,null,2003103128,null,Never
+1824467,15106,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3300655,16792,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+294099,73221,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,MOTAMEDI AND ASSOCIATES,null,2026957999,2023-01-18,Never
+672544,60675,Marketable - Safe to Send,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,ID CARE SOMERSET,Priority 3,2024848061,2023-08-11,Never
+3326406,3852,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,Yes,null,APPLE WELLNESS CENTER,Priority 2,2018681329,2023-10-11,Never
+2016934035,99922,"Undetermined, but not a part of Target List",null,null,null,null,Priority,None,null,null,null,null,null,null,2022-12-06,Never
+2046978798,344371,Marketable - Valid Email,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+2032037670,343614,"Undetermined, but a part of Target List",Non-ECL,Non-EC,null,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,No,null,FAMILY PRACTICE CENTER PC,Priority 3,2002833299,null,Never
+2019321777,108663,Marketable - Safe to Send,Tier 2,Non-EC,null,Prescribe,Priority,Yes,P3: Efficient Empath,No,null,AHF HEALTHCARE CENTER SOUTH BEACH,Priority 3,2024978783,2023-12-22,Loyalist
+2017880269,108599,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+345778,52994,Opt-Out,TAM Added,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,KEY WEST URGENT CARE AND FAMILY DOCTOR,TAM Added Priority,2002896251,2023-11-30,New
+2030890446,129986,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,Non-Priority,Yes,P5: Consistent Professional,Yes,Transform,BLUEGRASS CARE CLINIC,Priority 2,2046331784,null,Never
+2021450139,105797,Marketable - Safe to Send,null,null,Early Engager,null,Priority,None,null,null,null,null,null,null,2023-11-01,Never
+1008034,38932,Opt-Out,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,CITICARE INC,null,2003180514,null,Never
+3185020,345045,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2235670,21900,Marketable - Safe to Send,null,null,null,null,Priority,None,null,null,null,null,null,null,null,Never
+982824,36950,Opt-Out,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P5: Consistent Professional,Yes,null,AVENUE 360 HEALTH AND WELLNESS,Priority 2,2004661566,2023-12-14,Never
+1040034,39756,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P4: Intuitive Supporter,Yes,null,UTICA PARK CLINIC 44TH AND HARVARD,Priority 2,2021283764,2023-12-12,Never
+841067,50198,Opt-Out,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3304233,345147,Marketable - Safe to Send,null,null,Early Engager,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+2041160342,343755,"Undetermined, but a part of Target List",Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P4: Intuitive Supporter,No,null,SAN FRANCISCO CIVIC CENTER CARBON HEALTH CLINIC,Priority 3,2047316452,2023-12-18,Never
+129346,48702,Marketable - Valid Email,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P6: Ambitious Achiever,No,null,PHOEBE PUTNEY MEMORIAL HOSPITAL,null,2002808397,null,Never
+3188036,28048,Opt-Out,Tier 3,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P3: Efficient Empath,No,null,SANITAS MEDICAL CENTER,Priority 3,2039344417,2023-08-22,Never
+3272374,352923,Marketable - Valid Email,Non-ECL,EC,Early Engager,Unconvinced/Skeptic,Non-Priority,Yes,P5: Consistent Professional,No,null,DRSNIP,Priority 3,2406908125,2023-12-13,New
+1047973,14736,Marketable - Safe to Send,Tier 1,Non-EC,Early Engager,Recognize Need,Priority,Yes,P2: Sympathetic Conventionalist,Yes,null,MD DO ASSOCIATES INC,Priority 1,2036874836,2023-12-20,Loyalist
+3365711,38959,Marketable - Safe to Send,Tier 2,Non-EC,Early Engager,Unconvinced/Skeptic,Priority,Yes,P2: Sympathetic Conventionalist,No,null,OHIOHEALTH PHYSICIANS GROUP PRIMARY CARE,Priority 3,2021010376,2025-10-17,Never
+2019138185,137212,Bounce,Tier 3,Non-EC,Early Engager,Non-Retail Writer,Priority,Yes,P1: Informed Innovator,Yes,null,BROOKDALE HOSPITAL MEDICAL CENTER,Priority 2,2002805118,2023-05-12,New
+997256,352859,Opt-Out,null,null,null,null,Non-Priority,None,null,null,null,null,null,null,null,Never
+3291011,352928,Marketable - Safe to Send,Non-ECL,EC,null,Unconvinced/Skeptic,Priority,Yes,P6: Ambitious Achiever,No,null,PCC MELROSE PARK FAMILY HEALTH CENTER,null,2003275890,null,New
+2019821123,353008,Marketable - Safe to Send,Tier 3,Non-EC,null,Non-Retail Writer,Priority,Yes,P3: Efficient Empath,Yes,null,FAIR HAVEN COMMUNITY HEALTH CENTER,Priority 2,2003140714,null,New
+2032083554,350246,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+231301,42733,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,150520,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171234,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,147375,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,164279,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148921,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,157029,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2031235200,203515,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047574505,114714,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,93734,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,142270,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,181798,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,188302,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,98411,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,143085,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019635888,139532,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2042844675,89615,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3293163,22706,Bounce,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046635666,128691,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+665865,77615,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1006579,24506,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+734204,68918,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+581016,50637,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2909262,19273,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047505109,100750,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2042448136,138455,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2016338727,137699,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,2023-11-28,Never
+2044603308,105403,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020576400,110502,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2038840691,107566,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+9990474631,350802,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046643696,84939,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2023-05-12,Never
+162696,50551,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3070907,26495,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,192856,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,193312,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,142110,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,156803,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,169877,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,176669,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,177917,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2968786,39196,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3284562,1279,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+687127,62255,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+215657,48163,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046926120,125458,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+233040,80104,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+700599,42852,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3070837,23255,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+635482,44777,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+990549,6378,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1002675,5800,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2017723147,94022,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2247168,31860,Marketable - Safe to Send,Non-ECL,Non-EC,null,Non-Retail Writer,null,Yes,P5: Consistent Professional,Yes,Perform,BOSTON MEDICAL CENTER,Priority 1,2002804128,null,Never
+3400620,37550,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3398021,23208,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,117955,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,176874,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2024767479,107599,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021430271,127286,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025676355,114317,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3011143,19796,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3406173,40436,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+728997,59879,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046785285,122990,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2023-06-08,Never
+527842,79193,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2024936163,126246,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025655171,128489,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2703211,39487,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2022-10-26,Never
+null,164090,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,185834,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,299678,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2023074021,109573,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3391737,25918,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1751305,37042,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046122789,138618,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046522204,98087,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+94803,69195,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+722263,44901,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047564200,110037,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+420197,78235,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2016840231,106850,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+39826,53630,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2005577919,347994,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046227328,125696,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2021624890,200255,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148156,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,156194,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,158006,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,158185,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,182893,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020696429,128135,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+9990188788,105366,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1470797,6704,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3071355,3554,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1750831,39437,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+8647,64095,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2022719980,138214,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2564344,17617,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027293924,101630,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-09-08,Never
+2027532110,128000,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,165384,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,179088,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,183488,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,164907,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171087,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,107789,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,168385,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,168681,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+127192,46206,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3419695,3793,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2037877264,82239,Marketable - Valid Email,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+791477,53688,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+355598,41330,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3335225,11245,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046989366,143916,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-03-01,Never
+116269,59053,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2707648,29865,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,166888,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,179268,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,182684,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,161514,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3339237,12932,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2908387,29881,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+135909,52172,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+819480,52601,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1012232,7440,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+348575,68900,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2018500228,132268,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3411513,7252,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+739522,43981,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046228413,134192,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+541657,47583,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,129564,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,161562,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,181666,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,156871,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,175571,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+485361,67051,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019837371,96207,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2021130085,118387,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+695818,77659,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+462809,43643,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2569956,31365,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046715639,111089,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020287838,105802,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3043472,38436,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2612054,19756,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2023-01-13,Never
+1001784421,13089,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+30393,54692,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152971,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2033591531,200836,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2616218,12038,Invalid/Unsafe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2025290734,91727,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2027029211,93460,Invalid/Unsafe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3100569,37544,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2023016386,203724,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+303327,60777,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+553386,76360,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2043652912,86134,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047382596,139128,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2616062,18920,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+418735,49621,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,162702,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,174674,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,154329,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,216599,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,267044,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+316591,44900,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+403884,47471,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047122846,88353,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2024974824,87122,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3227859,5230,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,171232,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,182474,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,151619,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,173775,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,174623,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,183207,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,145481,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,214223,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,282191,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+9990192950,121789,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2004665913,134206,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1086916,28727,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1002418861,38812,Marketable - Valid Email,Non-ECL,Non-EC,Early Engager,Non-Retail Writer,null,Yes,P5: Consistent Professional,Yes,Transform,DUKE UNIVERSITY HOSPITAL,Priority 1,2002804727,null,Never
+2025406210,108513,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+572217,54729,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2045391421,122080,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3053636,17702,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2020229004,88789,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2611841,13460,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,151048,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,166512,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,161730,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,154995,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,145353,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148997,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2042418185,130118,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+675266,81094,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046998702,111098,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2024-10-09,Never
+2024905539,98348,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1002411007,19649,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046553092,82338,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2024760528,205512,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3036914,14320,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047128541,128783,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2007794378,138188,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3026329,31462,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1001810583,35833,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+831450,76732,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,165840,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,184435,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,234622,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+977828,35989,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+834630,49346,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3266717,3633,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1001807572,35151,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2018501436,86742,Marketable - Valid Email,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+640408,50116,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,146572,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,161316,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,173242,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,164965,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171689,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021978387,103385,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2007117138,119355,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2034416943,102517,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3409677,32654,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+302829,82480,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019827218,107492,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2027372289,100354,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2026556904,206745,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021369502,86605,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2027053854,106371,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+81179,45544,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,153890,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,156330,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,172250,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,181462,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,174249,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,213698,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2566191,14888,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027026542,201664,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+215323,61923,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+439880,64419,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2027234123,92340,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-01-30,Never
+3076181,10265,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2036852883,207042,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+725011,50874,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3290409,34187,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2041172430,136197,"Undetermined, but a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1001830386,15610,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2036366762,128657,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,104450,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,149782,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,157651,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,163341,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,176781,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3325666,27454,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2016289502,97960,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3183844,16704,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2005573966,105510,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2026489590,109685,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2022-07-06,Never
+694885,41463,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3309824,37299,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2041976596,137163,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3045966,25647,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2018197968,99160,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2257300,26084,Bounce,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2557091,12874,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2018134579,125685,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2317527,34517,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+394605,48160,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+333627,80972,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,158747,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,162091,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,183239,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,140093,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148885,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171161,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,256246,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,262975,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,308095,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+783942,40893,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+824728,46395,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2041560234,112659,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025354331,92649,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-05-10,Never
+2027100973,114389,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2044484039,106627,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3272741,32397,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2042405156,106306,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+818231,68310,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,177056,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,182033,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2045761971,111556,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2311848,37098,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2030922103,116179,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2045980801,91729,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019836281,116326,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046998892,138643,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2005572461,80361,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2003912867,25397,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+9990127685,126742,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020801048,114062,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,167178,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,241822,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+28933,65994,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3133084,35790,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047193316,129014,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046956736,139922,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2042002661,135376,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2030900338,102802,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2045719397,135464,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+383059,58006,Marketable - Valid Email,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+639851,54950,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,168356,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,132767,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,181659,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,144173,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019606059,200870,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2916149,15323,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3097070,20119,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+113723,69436,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+412076,47230,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1091356,28045,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2020230393,100042,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046576387,111049,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2025-06-14,Never
+2040300245,110898,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,150748,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,158020,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,160340,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,146914,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,178854,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,144271,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,157187,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,140041,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+818696,61678,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+114434,58631,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2017944662,84254,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025564769,203704,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1010250,27997,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1021284,19544,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2044527629,133687,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046635710,129344,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2024-06-27,Never
+2019831925,128083,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2008856411,207172,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+169306,41807,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2032827645,200463,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,149672,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152892,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,153196,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,184236,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,178130,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,186142,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,187694,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,144797,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,242366,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,298509,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3147020,25881,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+438963,58493,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2020695573,203090,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+989687,31186,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+187519,62682,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+928319,59366,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+640346,54360,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047335160,115881,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-08-30,Never
+948498,3886,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021899749,109390,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,147600,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,116599,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,210483,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+626050,69349,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3278388,4716,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046925669,93129,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3267238,31360,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+165466,65983,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027212958,84972,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,2024-03-27,Never
+2046944581,141151,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+818762,42489,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2005581117,109129,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2024828214,80811,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+372364,79739,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025615866,89884,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019793715,199659,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027621811,200522,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+627128,62785,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,100068,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,117512,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,103234,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,151790,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,145763,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,142985,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,175377,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3309303,7710,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019358818,143244,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+889534,64436,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+939386,10688,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2005572260,107272,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,151376,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,165000,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,172644,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,151643,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,156897,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,180389,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2039325857,111468,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1749139,35387,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025419726,87905,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046750367,352490,Opt-Out,Non-ECL,EC,null,Unconvinced/Skeptic,null,Yes,P6: Ambitious Achiever,Yes,null,THRIVE ALABAMA,Priority 1,2026955505,null,Never
+343631,63341,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+672373,57648,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1001815942,15288,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,175296,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,169338,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,280383,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020910503,90061,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2904558,40952,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2022416522,135623,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+111280,54566,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2972524,10189,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+828805,351147,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019819898,351872,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2931862,1025,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047694239,231302,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+935266,54672,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,165052,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,174767,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,176733,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2022617436,111753,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021146343,105212,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047650565,229718,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+791323,80632,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2021362697,139371,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+895000,51045,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2020240469,98148,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2005590184,110788,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2045761172,116929,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3071304,16644,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+9990481843,117460,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,150960,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,164574,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,89681,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,243502,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019824949,351850,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+665530,73603,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2040716233,118827,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-10-10,Never
+2047025140,135532,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2024-06-07,Never
+2970568,10997,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1000620353,6953,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-04-11,Never
+null,153080,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152166,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,166177,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1001755773,2169,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1747482,16585,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2927072,5081,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047149500,115148,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1758929,38878,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2298864,19907,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2042857357,352765,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,175019,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,153889,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,215147,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2038830587,87346,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+188052,66847,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+986349,9001,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+644768,61442,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+664641,73192,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,null,Yes,P5: Consistent Professional,No,null,VIVO INFUSION MIDDLEBURG HEIGHTS,null,2022960117,2022-08-30,Never
+2040276052,134879,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047138717,137614,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020861639,93208,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1000868445,38227,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027171901,134755,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2035770860,204570,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2024-11-08,Never
+805059,64886,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2027471086,125118,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2031235704,207297,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046699589,105113,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,112521,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,114921,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+827960,76514,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2036838779,109789,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2017875027,201366,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2034385632,201825,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020311926,107017,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2022014074,136767,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2025-10-28,Never
+835356,62796,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1001775460,8439,Marketable - Valid Email,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2215550,16641,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+668795,69598,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2561193,7421,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152740,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,147509,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,259835,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025874736,101299,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2037381875,97336,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2005586460,92936,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2041133972,137147,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2566056,10523,Marketable - Safe to Send,Non-ECL,Non-EC,Early Engager,Unconvinced/Skeptic,null,Yes,P6: Ambitious Achiever,No,null,ABOVE URGENT CARE CENTER,Priority 3,2003010352,null,Never
+2018014149,99641,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1081030,7472,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+114226,57023,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2024966925,94143,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152419,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148936,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,159368,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,141974,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148515,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046898035,135089,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1002401992,9462,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021791219,203705,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2016892993,109676,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3228761,29079,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+109827,58578,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+697821,63496,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2038822911,118376,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2022589469,111722,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+530660,49866,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,143747,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,149535,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,149979,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,142361,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046871662,116998,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+76338,43754,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2022541200,350058,Invalid/Unsafe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025748750,89371,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+683338,59384,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2036325723,117966,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+692363,65820,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,181160,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,182047,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,126565,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,265844,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+946481,15380,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+390124,65394,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2020926953,203311,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3141131,17006,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1001836286,9446,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047003181,109427,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-11-16,Never
+2020861872,96241,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2045653262,116327,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2024962738,84864,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152844,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,155850,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,172814,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,150151,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,177125,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,194820,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,211315,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+784182,74766,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2021144895,136974,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+9990005596,109487,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019824341,116318,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+433389,72597,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+173254,57879,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+764103,48458,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3394345,7857,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2004788828,116460,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,186616,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,143606,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,163994,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171642,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,215800,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+452679,58521,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025244582,128566,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1758868,24749,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2031942346,83478,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020530290,136076,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3124503,28349,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,144618,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,147070,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,148002,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,182462,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3144694,405,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+183174,73660,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1076620,32087,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2037880952,106736,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,2023-10-26,Never
+927323,78142,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3110357,206525,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+712024,44440,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,145809,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,180406,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,183479,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,188891,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047528537,101895,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,2025-07-16,Never
+2046970005,132463,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2045755849,111552,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2003958017,86253,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+54294,50468,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021251114,111638,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2930164,33001,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+85658,60568,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046714695,122172,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2022-04-12,Never
+2047127394,115857,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,166523,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2030479878,80999,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027476321,134787,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047471392,111719,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2025676494,89904,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2019678595,349685,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027172644,204984,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2003929543,1636,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1022827,1589,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+478276,51402,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1090256,27983,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,172694,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,157755,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,86161,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,149005,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,178993,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1001809533,31066,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2016319474,97223,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046797080,136668,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027020711,99230,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2038364451,123144,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+356058,79707,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,2023-09-22,Never
+2046523339,350583,Marketable - Safe to Send,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2022786822,202829,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2045926121,137425,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+478240,61343,Marketable - Safe to Send,null,null,Early Engager,null,null,None,null,null,null,null,null,null,2025-10-16,Never
+null,32115,null,null,null,Early Engager,null,null,null,null,null,null,null,null,null,null,Never
+2022588887,94079,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2036862599,207298,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2045868659,116363,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,139300,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171032,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,186916,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,115938,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,165703,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+128690,41011,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3046534,11053,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+537925,64305,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2040290919,140982,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2003572241,22839,Marketable - Valid Email,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+273129,46687,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3272604,2858,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047003868,92214,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+null,152300,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,168216,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,151242,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,161881,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,260411,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020948755,126396,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2611321,40924,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2022-02-21,Never
+185320,68530,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2046615863,91777,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+3424082,24338,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+693913,80488,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2040711514,103292,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+923948,81468,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2024779502,117701,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2027490341,94760,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,129580,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,154968,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,115950,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,116026,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,158218,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,152851,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,157069,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3185360,9517,Opt-Out,null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2027272773,106636,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,2022-04-22,Never
+690258,45769,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2020698575,90041,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2047148127,124057,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1002197064,29445,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2041161659,90080,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+830204,64942,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2046541697,110412,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,149144,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,175736,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,177356,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,171910,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,153683,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,181999,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,161657,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,253361,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,312751,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021210490,84347,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+498758,57773,Opt-Out,null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2019739736,124549,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1690035,35367,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+683663,73220,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+45383,70248,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+2021991223,105268,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+1700107,3221,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+2047346838,82493,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+450205,65462,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+3056693,15375,"Undetermined, but not a part of Target List",null,null,Early Engager,null,null,None,null,null,null,null,null,null,null,Never
+1039709,28793,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,179252,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,147146,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,105293,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,147333,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,163677,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never
+null,173289,"Undetermined, but not a part of Target List",null,null,null,null,null,None,null,null,null,null,null,null,null,Never

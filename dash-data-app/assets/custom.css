@@ -1,0 +1,122 @@
+.form-check-input[type="radio"]:checked{
+    background-color: #e40046 !important;
+    border-color: #e40046 !important;
+}
+
+.form-check-input:focus{
+    box-shadow: 0 0 0 0.05rem rgba(228, 0, 70, 0.25) !important;
+}
+
+.Select__value-container--is-multi {
+  max-height: 80px !important; 
+  overflow-y: auto !important; 
+  padding-right: 6px;           
+}
+.Select__control {
+  overflow: visible !important;
+}
+
+.Select-control{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Select__menu {
+  max-height: 280px;                
+  overflow-y: auto;
+  z-index: 2001 !important;         
+}
+
+.Select--multi .Select-multi-value-wrapper{
+  max-height: 80px !important;
+  overflow-y: auto !important;
+  padding-right: 6px;
+  width: 100%;
+}
+
+.Select-menu-outer,
+.VirtualizedSelectMenuOuter {
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: 2001 !important;      
+}
+
+.Select__option--is-focused,
+.VirtualizedSelectFocusedOption {
+  background-color: #ffe5e9 !important;
+  color: #000 !important;
+}
+.Select__option--is-selected,
+.VirtualizedSelectOption.is-selected {
+  background-color: #e40046 !important;
+  color: #fff !important;
+}
+
+.Select__option {
+  white-space: normal !important;       
+  word-wrap: break-word !important;      
+  line-height: 30px !important;   
+  font-size: 13px;     
+  padding: 10px 14px !important;         
+  min-height: 30px !important;          
+  border-bottom: 1px solid #f2f2f2 !important; 
+  font-weight: bold;
+  margin: 5px 0px 5px 0px;
+  transition: background-color 0.15s ease-in-out, padding 0.1s ease-in-out;
+}
+
+.Select-arrow-zone{
+  visibility: none;
+}
+
+.VirtualizedSelectOption {
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  line-height: 20px !important;
+  font-size: 13px;    
+  padding: 10px 14px !important;
+  min-height: 20px !important;
+  border-bottom: 1px solid #f2f2f2 !important;
+  font-weight: bold;
+  margin: 5px 0px 5px 0px;
+  transition: background-color 0.15s ease-in-out, padding 0.1s ease-in-out;
+}
+
+.Select__option--is-focused,
+.VirtualizedSelectFocusedOption {
+  background-color: #ffe5e9 !important;
+  color: #000 !important;
+  cursor: pointer;
+  padding-left: 16px !important;        
+}
+
+.Select__option--is-selected,
+.VirtualizedSelectOption.is-selected {
+  background-color: #e40046 !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.Select__menu {
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  min-width: 160px !important;
+  width: auto !important;
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+
+#count-loading .dash-spinner {
+  margin-left: 0 !important;
+  left: 0 !important;
+}
+
+#count-loading{
+  display: flex;
+  justify-content: left;
+}
+
+.imp-filters-container, .product-filter-container {
+  overflow: visible !important;
+}
