@@ -232,8 +232,6 @@ def build_filter_json(
         "data_info": data_info
     }
 
-
-
 def background_insert_json_filters(brand_key, json_obj):
     try:
         cfg = Config()
@@ -406,7 +404,6 @@ def safe_sorted_unique(values):
             return (1, str(x).lower())
     return sorted(list({v for v in values if v is not None}), key=keyer)
 
-
 def prepare_filter_options(df, mode):
     col_options = {}
     skip_cols = ["Marketability", "ZIP", "State"] if mode == "multi" else []
@@ -416,7 +413,6 @@ def prepare_filter_options(df, mode):
         uv = df[col].dropna().unique().tolist()
         col_options[col] = safe_sorted_unique(uv)
     return col_options
-
 
 def build_filter_cards(brand_name, col_options, mode):
     cards = []
@@ -480,7 +476,6 @@ def build_filter_cards(brand_name, col_options, mode):
         )
         cards.append(dbc.Col(card, width=3))
     return dbc.Row(cards, justify="start")
-
 
 def build_shared_filters(mode):
     return dbc.Card(
@@ -551,7 +546,6 @@ def build_shared_filters(mode):
         style={"marginBottom": "20px", "padding": "10px"}
     )
 
-
 def build_collapsible_brand_card(brand_key, title, mode):
     df = {
         "apretude": apretude_df,
@@ -580,7 +574,6 @@ def build_collapsible_brand_card(brand_key, title, mode):
         ],
         style={"marginBottom": "20px", "padding": "10px"}
     )
-
 
 brand_map = {
     "2": ("dovato", dovato_df),
@@ -703,7 +696,6 @@ app.layout = html.Div([
             dbc.Row([
                 dbc.Col([
                     dbc.Row([
-                        # dbc.Col(html.Div(), width=1),
                         dbc.Col([
                             html.H6("Records", style={"textAlign": "center", "marginBottom": "4px", "paddingBottom": "4px"}),
                             dcc.Loading(
@@ -733,9 +725,7 @@ app.layout = html.Div([
                         dbc.Col([], width=10, align="center")
                     ], align="center")
                 ], width=7),
-
                 dbc.Col([], width=1),
-
                 dbc.Col([
                     dbc.Row([
                         dbc.Col(
@@ -871,7 +861,6 @@ def update_apretude_filters(values, ids, current_data):
             current_data[col] = val
     return current_data
 
-
 @app.callback(
     Output("cabenuva-values-store", "data", allow_duplicate=True),
     Input({"type": "dynamic-filter-cabenuva", "index": ALL}, "value"),
@@ -910,7 +899,6 @@ def update_dovato_filters(values, ids, current_data):
             current_data[col] = val
     return current_data
 
-
 @app.callback(
     Output("rukobia-values-store", "data", allow_duplicate=True),
     Input({"type": "dynamic-filter-rukobia", "index": ALL}, "value"),
@@ -944,7 +932,6 @@ def update_rukobia_filters(values, ids, current_data):
 )
 def trigger_filter(*_):
     return time.time()
-
 
 @app.callback(
     Output("num-hcp", "children"),
@@ -1175,7 +1162,6 @@ def toggle_shared_filters(btn, is_open):
         return not is_open
     return is_open
 
-
 @app.callback(
     Output("collapse-apretude", "is_open"),
     Output("collapse-cabenuva", "is_open"),
@@ -1207,7 +1193,6 @@ def toggle_all_collapses(a, b, c, d, open_a, open_b, open_c, open_d):
         return open_a, open_b, open_c, not open_d
 
     return open_a, open_b, open_c, open_d
-
 
 @app.callback(
     Output("dynamic-main-filter-container", "children"),
