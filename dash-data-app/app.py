@@ -12,6 +12,43 @@ from databricks.sdk.core import Config
 from typing import Dict, List, Tuple
 import threading
 import json
+from flask import request, jsonify
+import requests as pyreq
+
+app = dash.Dash(
+    __name__,
+    external_stylesheets=[
+        dbc.themes.BOOTSTRAP,
+        "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    ],
+    suppress_callback_exceptions=True
+)
+
+server = app.server 
+
+def _extract_user_from_headers(req: request) -> Dict[str, str]:
+    email = (
+        req.headers.get("X-Forwarded-Email")
+        or req.headers.get("X-Forwarded-Preferred-Username")
+        or req.headers.get("X-Forwarded-User")
+    )
+    ip = req.headers.get("X-Real-Ip") or req.remote_addr
+    return {"email": email, "ip": ip}
+
+@server.get("/whoami")
+def whoami():
+    data = _extract_user_from_headers(request)
+    print("Request: ", data)
+    server.logger.info(f"/whoami data: {data}")
+
+    if not data.get("email"):
+        try:
+            ctx = dbutils.notebook.entry_point.getDbutils().notebook().getContext()
+            data["email"] = ctx.userName().get()
+        except Exception:
+            pass
+
+    return jsonify(data)
 
 assert os.getenv("DATABRICKS_WAREHOUSE_ID")
 
@@ -484,9 +521,9 @@ def build_shared_filters(mode):
                 [
                     html.H5("Shared Filters", style={"display": "inline-block"}),
                     dbc.Button(
-                        "Click to open",
+                        html.I(className="bi bi-chevron-down"),
                         id="collapse-button-shared",
-                        color="link",
+                        color="gray",
                         n_clicks=0,
                         style={"float": "right", "fontWeight": "bold"}
                     ),
@@ -559,9 +596,9 @@ def build_collapsible_brand_card(brand_key, title, mode):
             dbc.CardHeader([
                 html.H5(title, style={"display": "inline-block"}),
                 dbc.Button(
-                    "Click to open",
+                    html.I(className="bi bi-chevron-down"),
                     id=f"collapse-button-{brand_key}",
-                    color='link',
+                    color='gray',
                     n_clicks=0,
                     style={"float": "right", "fontWeight": "bold"}
                 )
@@ -582,15 +619,6 @@ brand_map = {
     "9": ("apretude", apretude_df)
 }
 
-app = dash.Dash(
-    __name__,
-    external_stylesheets=[
-        dbc.themes.BOOTSTRAP,
-        "https://cdn.jsdelivr.net/npm/bootstrap-icon@1.11.3/font/bootstrap-icons.css"
-    ],
-    suppress_callback_exceptions=True
-)
-
 app.layout = html.Div([
     dcc.Store(id="apretude-values-store", data={}),
     dcc.Store(id="cabenuva-values-store", data={}),
@@ -598,6 +626,8 @@ app.layout = html.Div([
     dcc.Store(id="rukobia-values-store", data={}),
     dcc.Store(id="filtered_df_store"),
     dcc.Store(id="filter-trigger"),  
+    dcc.Store(id='whoami-store'),
+    dcc.Interval(id="whoami-ping", interval=250, max_intervals=1),
 
     html.Div([
         dbc.Row([
@@ -835,7 +865,8 @@ app.layout = html.Div([
             "borderTop": "1px solid #ddd",
             "padding": "10px 20px",
             "zIndex": "1000",
-            "boxShadow": "0 -2px 8px rgba(0,0,0,0.05)"
+            "boxShadow": "0 -2px 8px rgba(0,0,0,0.05)",
+            "height": "90px"
         }),
 
         html.Div(id='hidden-div', style={"display": "none"})
@@ -987,13 +1018,6 @@ def filter_all(
         brand_name, df = brand_map[mode]
         df_full = df.copy()
 
-        if shared_marketability:
-            df_full = df_full[df_full["Marketability"].isin(shared_marketability)]
-        if shared_state:
-            df_full = df_full[df_full["State"].isin(shared_state)]
-        if shared_zip:
-            df_full = df_full[df_full["ZIP"].isin(shared_zip)]
-
         active_filters = filters_map[brand_name]
 
         if not active_filters:
@@ -1077,17 +1101,20 @@ def filter_all(
     State("shared-marketability", "value"),
     State("shared-state", "value"),
     State("shared-zip", "value"),
+    State("whoami-store", "data"),
     prevent_initial_call = True
 )
-def send_to_modd(n_clicks, mode, ap_filters, cab_filters, dov_filters, ruk_filters, shared_mkt, shared_state, shared_zip):
+def send_to_modd(n_clicks, mode, ap_filters, cab_filters, dov_filters, ruk_filters, shared_mkt, shared_state, shared_zip, whoami):
     if not n_clicks:
         raise dash.exceptions.PreventUpdate
+
+    print(whoami)
 
     if mode not in ["2", "5", "6", "9", "multi"]:
         return None, False, ""
     
     brand_key = {"2": "dovato", "5": "rukobia", "6": "cabenuva", "9": "apretude", "multi": "multi"}[mode]
-    creator_email = "ruchir.x.tyagi@viivhealthcare.com"
+    creator_email = (whoami or {}).get("email") or "unknown@domain"
 
     json_obj = build_filter_json(brand_key, ap_filters, cab_filters, dov_filters, ruk_filters, shared_mkt, shared_state, shared_zip, creator_email)
 
@@ -1235,6 +1262,7 @@ def render_filter_id(mode):
     prevent_initial_call=True
 )
 def reset_or_mode_change(reset_click, ap_ids, cab_ids, dov_ids, ruk_ids):
+
     return (
         [None] * len(ap_ids),
         [None] * len(cab_ids),
@@ -1243,6 +1271,19 @@ def reset_or_mode_change(reset_click, ap_ids, cab_ids, dov_ids, ruk_ids):
         {}, {}, {}, {},
         None, None, None
     )
+
+@app.callback(
+    Output("whoami-store", "data"),
+    Input("whoami-ping", "n_intervals")
+)
+def load_whoami(_):
+    if _ is None:
+        raise dash.exceptions.PreventUpdate
+    try:
+        resp = pyreq.get("http://127.0.0.1:8000/whoami", timeout=2)
+        return resp.json()
+    except Exception:
+        return {"email": None, "ip": None}
 
 @app.callback(
     Output("shared-filter-wrapper", "style"),
