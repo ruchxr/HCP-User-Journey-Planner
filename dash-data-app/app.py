@@ -636,25 +636,27 @@ app.layout = html.Div([
                     dbc.Col(
                         html.Img(
                             src="https://i.ibb.co/gZMmw0vF/Vii-V-Logo.png",
-                            height="50px"
+                            style={"height": "60px", "width": "60px"}
                         ),
-                        width=3,
+                        width=2,
                         style={
                             "display": "flex",
                             "alignItems": "center",
-                            "justifyContent": "flex-end"
+                            "justifyContent": "center",
+                            "padding": "0px"
                         }
                     ),
                     dbc.Col(
-                        html.H4(
+                        html.H2(
                             "HCP User Journey Planner",
                             style={"color": "white", "fontWeight": "bold"}
                         ),
-                        width=9,
+                        width=10,
                         style={
                             "display": "flex",
                             "alignItems": "center",
-                            "justifyContent": "left"
+                            "justifyContent": "left",
+                            "padding": "0px"
                         }
                     )
                 ], style={"height": "100%"})
@@ -668,7 +670,8 @@ app.layout = html.Div([
         "position": "fixed",
         "top": "0",
         "left": "0",
-        "zIndex": "2000"
+        "zIndex": "2000",
+        "paddingLeft": "28px"
     }),
 
     html.Div([
@@ -866,7 +869,7 @@ app.layout = html.Div([
             "padding": "10px 20px",
             "zIndex": "1000",
             "boxShadow": "0 -2px 8px rgba(0,0,0,0.05)",
-            "height": "90px"
+            "height": "80px"
         }),
 
         html.Div(id='hidden-div', style={"display": "none"})
@@ -1242,34 +1245,141 @@ def render_filter_id(mode):
             build_collapsible_brand_card("rukobia", "Rukobia Filters", mode)
         ]
 
+
+import dash
+
 @app.callback(
-    Output({"type": "dynamic-filter-apretude", "index": ALL}, "value"),
-    Output({"type": "dynamic-filter-cabenuva", "index": ALL}, "value"),
-    Output({"type": "dynamic-filter-dovato", "index": ALL}, "value"),
-    Output({"type": "dynamic-filter-rukobia", "index": ALL}, "value"),
-    Output("apretude-values-store", "data"),
-    Output("cabenuva-values-store", "data"),
-    Output("dovato-values-store", "data"),
-    Output("rukobia-values-store", "data"),
-    Output("shared-marketability", "value"),
-    Output("shared-state", "value"),
-    Output("shared-zip", "value"),
+    Output({"type": "dynamic-filter-apretude", "index": ALL}, "value", allow_duplicate=True),
+    Output({"type": "dynamic-filter-cabenuva", "index": ALL}, "value", allow_duplicate=True),
+    Output({"type": "dynamic-filter-dovato", "index": ALL}, "value", allow_duplicate=True),
+    Output({"type": "dynamic-filter-rukobia", "index": ALL}, "value", allow_duplicate=True),
+    Output("apretude-values-store", "data", allow_duplicate=True),
+    Output("cabenuva-values-store", "data", allow_duplicate=True),
+    Output("dovato-values-store", "data", allow_duplicate=True),
+    Output("rukobia-values-store", "data", allow_duplicate=True),
+    Output("shared-marketability", "value", allow_duplicate=True),
+    Output("shared-state", "value", allow_duplicate=True),
+    Output("shared-zip", "value", allow_duplicate=True),
+    Output("multi-brand-container", "children", allow_duplicate=True),
     Input("reset_rules", "n_clicks"),
+    State("mode-radio", "value"),
     State({"type": "dynamic-filter-apretude", "index": ALL}, "id"),
     State({"type": "dynamic-filter-cabenuva", "index": ALL}, "id"),
     State({"type": "dynamic-filter-dovato", "index": ALL}, "id"),
     State({"type": "dynamic-filter-rukobia", "index": ALL}, "id"),
     prevent_initial_call=True
 )
-def reset_or_mode_change(reset_click, ap_ids, cab_ids, dov_ids, ruk_ids):
+def reset_on_mode_change(n_clicks, mode, ap_ids, cab_ids, dov_ids, ruk_ids):
+    if not n_clicks:
+        raise dash.exceptions.PreventUpdate
+
+    ap_ids  = ap_ids or []
+    cab_ids = cab_ids or []
+    dov_ids = dov_ids or []
+    ruk_ids = ruk_ids or []
+
+    def defaults_for(ids, set_yes=False):
+        vals = []
+        for id_ in ids:
+            if id_ is None:
+                vals.append(None)
+                continue
+            col = id_.get("index")
+            if set_yes and col and ("Target" in col):
+                vals.append(["Yes"])
+            else:
+                vals.append(None)
+        return vals
+
+    ap_store = {}
+    cab_store = {}
+    dov_store = {}
+    ruk_store = {}
+
+    shared_mkt = None
+    shared_state = None
+    shared_zip = None
+
+    if mode == "9":       
+        ap_vals  = defaults_for(ap_ids, set_yes=True)
+        cab_vals = defaults_for(cab_ids, set_yes=False)
+        dov_vals = defaults_for(dov_ids, set_yes=False)
+        ruk_vals = defaults_for(ruk_ids, set_yes=False)
+        multi_children = dash.no_update
+
+    elif mode == "6":      
+        ap_vals  = defaults_for(ap_ids, set_yes=False)
+        cab_vals = defaults_for(cab_ids, set_yes=True)
+        dov_vals = defaults_for(dov_ids, set_yes=False)
+        ruk_vals = defaults_for(ruk_ids, set_yes=False)
+        multi_children = dash.no_update
+
+    elif mode == "2":      
+        ap_vals  = defaults_for(ap_ids, set_yes=False)
+        cab_vals = defaults_for(cab_ids, set_yes=False)
+        dov_vals = defaults_for(dov_ids, set_yes=True)
+        ruk_vals = defaults_for(ruk_ids, set_yes=False)
+        multi_children = dash.no_update
+
+    elif mode == "5":    
+        ap_vals  = defaults_for(ap_ids, set_yes=False)
+        cab_vals = defaults_for(cab_ids, set_yes=False)
+        dov_vals = defaults_for(dov_ids, set_yes=False)
+        ruk_vals = defaults_for(ruk_ids, set_yes=True)
+        multi_children = dash.no_update
+
+    elif mode == "multi":  
+        ap_vals  = defaults_for(ap_ids, set_yes=False)
+        cab_vals = defaults_for(cab_ids, set_yes=False)
+        dov_vals = defaults_for(dov_ids, set_yes=False)
+        ruk_vals = defaults_for(ruk_ids, set_yes=False)
+
+        multi_children = [
+            build_collapsible_brand_card("apretude", "Apretude Filters", "multi"),
+            build_collapsible_brand_card("cabenuva", "Cabenuva Filters", "multi"),
+            build_collapsible_brand_card("dovato",   "Dovato Filters",   "multi"),
+            build_collapsible_brand_card("rukobia",  "Rukobia Filters",  "multi"),
+        ]
+
+    else:
+        ap_vals  = defaults_for(ap_ids, set_yes=False)
+        cab_vals = defaults_for(cab_ids, set_yes=False)
+        dov_vals = defaults_for(dov_ids, set_yes=False)
+        ruk_vals = defaults_for(ruk_ids, set_yes=False)
+        multi_children = dash.no_update
 
     return (
-        [None] * len(ap_ids),
-        [None] * len(cab_ids),
-        [None] * len(dov_ids),
-        [None] * len(ruk_ids),
-        {}, {}, {}, {},
-        None, None, None
+        ap_vals, cab_vals, dov_vals, ruk_vals,
+        ap_store, cab_store, dov_store, ruk_store,
+        shared_mkt, shared_state, shared_zip,
+        multi_children
+    )
+
+@app.callback(
+    Output("reset_rules", "disabled"),
+    Output("reset_rules", "style"),
+    Input("mode-radio", "value"),
+    prevent_initial_call=True
+)
+def toggle_reset_button(mode):
+    if mode == "multi":
+        return (
+            True,  
+            {
+                "fontWeight": "bold",
+                "width": "100%",
+                "cursor": "not-allowed",
+                "opacity": "0.6"
+            }
+        )
+    return (
+        False,  
+        {
+                "fontWeight": "bold",
+                "width": "100%",
+                "cursor": "pointer",
+                "opacity": "1.0"
+        }
     )
 
 @app.callback(
@@ -1296,4 +1406,4 @@ def show_shared_filters(mode):
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
